@@ -1,0 +1,13 @@
+{
+  "default-registry": {
+    "kind": "git",
+    "baseline": "d1222eae6e63538dbaa93880422612dcaf945182",
+    "repository": "https://github.com/microsoft/vcpkg"
+  },
+  "overlay-ports": [
+    "../vcpkg_common/ports"
+  ],
+  "overlay-triplets": [
+    "../vcpkg_common/toolchains_neumann"
+  ]
+}

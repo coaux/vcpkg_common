@@ -1,0 +1,6 @@
+[submodule "toolchains_neumann"]
+	path = toolchains_neumann
+	url = https://github.com/Neumann-A/my-vcpkg-triplets.git
+[submodule "vcpkg"]
+	path = vcpkg
+	url = https://github.com/microsoft/vcpkg.git
