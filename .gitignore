@@ -1,0 +1,9 @@
+*~
+.#*
+*#
+*.orig
+*.rej
+*.bak
+*.log
+[Bb]uild/
+[Bb]uild-*/
