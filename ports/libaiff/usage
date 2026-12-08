@@ -1,0 +1,4 @@
+libaiff provides CMake targets:
+
+    find_package(libaiff CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE libaiff::aiff)
